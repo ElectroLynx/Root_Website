@@ -1,10 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Jersey+15&family=VT323&display=swap');
+.jersey-15-regular {
+  font-family: "Jersey 15", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.vt323-regular {
+  font-family: "VT323", monospace;
+  font-weight: 400;
+  font-style: normal;
+}
+
 #title {
 
+ position: fixed;
+ border: solid #DE692A;
+ h1{
+  padding: 1px;
+ }
+ nav li {
+    font:"VT323" ;
+    text-decoration: underline;
+    display: inline-flex;
+    padding: 5px;
+  }
+ display: flex;
+ align-items: center;
+ 
+ border-radius: 12px;
  color: #DE692A;
-
+ font-family: "jersey 15";
+ img{
+    display: flex;
+    border-radius: 12px;
+    height: 50px;
+   }
 
 
 }
+
 #ajout {
 
 
@@ -15,4 +48,11 @@ background-color: #DE692A;
 font-size: 80%;
 width: 100%;
 height: 40px;
+}
+#commandes {
+  border: gray solid;
+  border-radius: 12px;
+  border-width: 1px;
+  margin-top: 40px;
+  
 }
